@@ -62,7 +62,7 @@
   <tr><td>附近的活动</td><td>设备位置（仅在你授权时；只在手机上使用，不上传）</td><td>显示你附近的活动、按距离排序；在城市列表里选出离你最近的城市</td><td>改为按你选择的城市显示活动</td></tr>
   <tr><td>到场签到</td><td>你点击「我到了」时的设备位置</td><td>确认你已到达活动地点，处理签到争议</td><td>不发送位置，可请组局者人工确认</td></tr>
   <tr><td>在聊天中发送位置</td><td>你选择发送的位置和地址</td><td>发送给聊天对象，并生成地图预览</td><td>无法发送位置，其他聊天功能不受影响</td></tr>
-  <tr><td>发起和报名活动</td><td>活动的时间、地点、人数和介绍；报名、签到、出席记录；评价；信用分</td><td>组织和参加线下活动；记录履约情况</td><td>无法使用活动功能</td></tr>
+  <tr><td>发起和报名活动</td><td>活动的时间、地点、人数和介绍；报名、签到（含签到时的位置）、出席记录；评价；信用分</td><td>组织和参加线下活动；记录履约情况</td><td>无法使用活动功能</td></tr>
   <tr><td>实名认证（自愿）</td><td><strong>【真实姓名】【证件号码】【证件照片】</strong></td><td>确认是你本人，显示「已实名」标识；发起收费活动的前提</td><td>不影响一般使用；不显示实名标识，不能发起收费活动</td></tr>
   <tr><td>学校认证（自愿）</td><td>学校名称、<strong>【在读证明材料】</strong></td><td>显示「已认证学校」标识</td><td>不显示学校认证标识</td></tr>
   <tr><td>动态、评论、私信和群聊</td><td>你发布的文字和图片；关注、拉黑关系；举报</td><td>提供社交功能；处理举报、保障安全</td><td>无法使用对应功能</td></tr>
@@ -113,26 +113,28 @@
   <tr><td>证件照片等认证材料</td><td>审核完成后 30 天内删除照片，只保留「是否通过」的结果</td></tr>
   <tr><td>交易和资金记录</td><td>法律要求的期限（通常 6 年），期间去掉与你身份的关联</td></tr>
   <tr><td>举报和安全处理记录</td><td>处理完成后最多 2 年，用于防止违规者重新注册</td></tr>
+  <tr><td>你申请导出的数据文件</td><td>生成后 3 天自动删除</td></tr>
 </table></div>
 <p><strong>安全措施</strong>：数据传输全程加密；密码加密保存；数据库按「每个用户只能读写自己可以访问的数据」设置权限；邮箱、手机号和认证材料只有你本人和经授权的审核人员能看到。如果发生可能危及你权益的数据泄露，我们会按法律要求通知你和相关的数据保护监管机构。</p>
 
 <h2>六、你的权利</h2>
-<p>你可以随时发邮件到 <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a> 行使以下权利：</p>
+<p>你可以在 App 内自助行使以下部分权利（见各项说明），也可以随时发邮件到 <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a>，我们会在一个月内回复：</p>
 <ul>
-  <li><strong>查阅</strong>：获取我们持有的你的个人信息副本</li>
+  <li><strong>查阅</strong>：获取我们持有的你的个人信息副本，可以在【我-设置-导出我的数据】自助导出（见下方「数据导出」）</li>
   <li><strong>更正</strong>：大部分资料可以在 App 内自行修改</li>
   <li><strong>删除</strong>：要求删除你的信息（法律要求保留的除外，见第五节）</li>
   <li><strong>限制处理、反对处理</strong>：尤其是基于正当利益的处理</li>
-  <li><strong>数据携带</strong>：以常用格式导出你提供的信息</li>
+  <li><strong>数据携带</strong>：以常用格式（JSON）导出你提供的信息，方式同上</li>
   <li><strong>撤回同意</strong>：例如关闭推送通知或定位，撤回不影响此前的处理</li>
 </ul>
+<p><strong>数据导出</strong>：在【我-设置-导出我的数据】验证身份后，我们会把你的资料、动态、评论、私信、活动、订单、信用分等信息打包成一个 JSON 文件，并提供 3 天内有效的下载链接，到期后文件自动删除。每 24 小时可以成功导出一次。为保护举报人，其他用户对你的举报记录不在导出范围内。注销冷静期内或账号被封禁、无法登录的，可以发邮件申请，我们验证身份后在一个月内提供。</p>
 <p>如果对我们的处理不满意，你有权向你所在地的数据保护监管机构投诉，见第十一节。</p>
 
 <h2>七、注销账号</h2>
 <ul>
-  <li><strong>入口</strong>：App 内注销功能即将上线（【我-设置-账号与安全-注销账号】）。在此之前，可发邮件到 <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a> 申请。</li>
+  <li><strong>入口</strong>：【我-设置-注销账号】。注销前，可以先在【我-设置-导出我的数据】导出你的数据。</li>
   <li><strong>注销前</strong>：请先处理你发起或报名、尚未结束的活动。</li>
-  <li><strong>处理时间</strong>：验证是你本人后，7 个工作日内完成。</li>
+  <li><strong>冷静期</strong>：验证是你本人并提交后，有 7 天冷静期，期间重新登录即可撤销注销；冷静期结束后，系统自动完成注销。</li>
   <li><strong>注销后</strong>：你的资料和内容按第五节删除或匿名化，其他用户看到的是「已注销用户」。用 Apple 登录的，我们会同时解除与你 Apple 账号的关联。注销不可恢复；之后用同一邮箱或手机号注册，是一个全新的账号。</li>
   <li>因违规被封禁的账号，在封禁期内不能用同一邮箱或手机号重新注册。</li>
 </ul>
@@ -192,7 +194,7 @@
   <tr><td>Nearby activities</td><td>Device location (only with your permission; used on your phone only, not uploaded)</td><td>Show activities near you, sorted by distance; pick the supported city closest to you</td><td>Activities are shown by the city you choose instead</td></tr>
   <tr><td>Check-in</td><td>Your device location when you tap "I've arrived"</td><td>Confirm you reached the venue; resolve check-in disputes</td><td>No location is sent; the host can confirm your arrival instead</td></tr>
   <tr><td>Sharing a location in chat</td><td>The location and address you choose to send</td><td>Send it to the person you're chatting with and show a map preview</td><td>You can't send locations; other chat features still work</td></tr>
-  <tr><td>Hosting and joining activities</td><td>Time, place, size and description of activities; sign-ups, check-ins and attendance; reviews; reliability score</td><td>Organise and attend in-person activities; keep a record of reliability</td><td>You can't use activity features</td></tr>
+  <tr><td>Hosting and joining activities</td><td>Time, place, size and description of activities; sign-ups, check-ins (including your location when you check in) and attendance; reviews; reliability score</td><td>Organise and attend in-person activities; keep a record of reliability</td><td>You can't use activity features</td></tr>
   <tr><td>ID verification (optional)</td><td><strong>【Legal name】【ID number】【ID document photos】</strong></td><td>Confirm you are who you say you are and show a "Verified" badge; required to host paid activities</td><td>No effect on general use; no Verified badge and you can't host paid activities</td></tr>
   <tr><td>School verification (optional)</td><td>School name, <strong>【proof of enrolment】</strong></td><td>Show a "School verified" badge</td><td>No school badge</td></tr>
   <tr><td>Posts, comments, messages and group chats</td><td>Text and images you post; follows and blocks; reports</td><td>Provide social features; handle reports and keep users safe</td><td>You can't use those features</td></tr>
@@ -243,26 +245,28 @@
   <tr><td>ID photos and other verification documents</td><td>Photos deleted within 30 days of the review; only the result (approved or not) is kept</td></tr>
   <tr><td>Transaction and payment records</td><td>As long as the law requires (usually 6 years), with the link to your identity removed</td></tr>
   <tr><td>Report and safety records</td><td>Up to 2 years after the case is closed, to stop rule-breakers re-registering</td></tr>
+  <tr><td>Data export files you request</td><td>Deleted automatically 3 days after they are created</td></tr>
 </table></div>
 <p><strong>Security</strong>: data is encrypted in transit; passwords are stored encrypted; database permissions let each user read and write only the data they are allowed to; your email, phone number and verification documents are visible only to you and authorised reviewers. If a data breach is likely to put your rights at risk, we will notify you and the relevant data protection authority as the law requires.</p>
 
 <h2>6. Your rights</h2>
-<p>You can exercise these rights at any time by emailing <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a>:</p>
+<p>You can exercise some of these rights yourself in the app (see each item below), or at any time by emailing <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a>. We will reply within one month:</p>
 <ul>
-  <li><strong>Access</strong>: get a copy of the personal information we hold about you</li>
+  <li><strong>Access</strong>: get a copy of the personal information we hold about you; you can export it yourself in Me &gt; Settings &gt; Export my data (see "Data export" below)</li>
   <li><strong>Rectification</strong>: most details can be edited in the app</li>
   <li><strong>Erasure</strong>: ask us to delete your information (except what the law requires us to keep; see section 5)</li>
   <li><strong>Restriction and objection</strong>: in particular to processing based on legitimate interests</li>
-  <li><strong>Portability</strong>: receive the information you gave us in a common format</li>
+  <li><strong>Portability</strong>: export the information you gave us in a common format (JSON), in the same way</li>
   <li><strong>Withdrawing consent</strong>: for example by turning off notifications or location; this doesn't affect processing before you withdrew</li>
 </ul>
+<p><strong>Data export</strong>: in Me &gt; Settings &gt; Export my data, once you have verified your identity, we package your profile, posts, comments, messages, activities, orders, reliability score and other information into a JSON file and give you a download link that is valid for 3 days. The file is deleted automatically when it expires. You can export successfully once every 24 hours. To protect people who make reports, reports made about you by other users are not included. If your account is in the deletion cooling-off period, or is suspended so that you cannot log in, you can request your data by email; we will provide it within one month after verifying your identity.</p>
 <p>If you are unhappy with how we handle your information, you can complain to the data protection authority where you live; see section 11.</p>
 
 <h2>7. Deleting your account</h2>
 <ul>
-  <li><strong>How</strong>: in-app account deletion (Me &gt; Settings &gt; Account &amp; Security &gt; Delete account) is coming soon. Until then, email <a href="mailto:hello@insidermonster.com">hello@insidermonster.com</a>.</li>
+  <li><strong>How</strong>: Me &gt; Settings &gt; Delete account. Before deleting, you can export your data in Me &gt; Settings &gt; Export my data.</li>
   <li><strong>Before deleting</strong>: please sort out any activities you are hosting or have joined that haven't finished.</li>
-  <li><strong>Timing</strong>: completed within 7 working days after we verify it's you.</li>
+  <li><strong>Cooling-off period</strong>: after we verify it's you and you submit the request, there is a 7-day cooling-off period, during which you can cancel the deletion simply by logging in again. When the cooling-off period ends, your account is deleted automatically.</li>
   <li><strong>Afterwards</strong>: your profile and content are deleted or anonymised as described in section 5, and other users see "Deleted user". If you used Sign in with Apple, we also revoke the link to your Apple account. Deletion is permanent; signing up again with the same email or phone number creates a new account.</li>
   <li>Accounts suspended for breaking our rules can't re-register with the same email or phone number during the suspension.</li>
 </ul>
